@@ -193,6 +193,14 @@ public function pos_paid(request $request){
         'payment'=>$payment
      ]);
 }
-
+public function manager(){
+    $vorod_student=Auth::user();
+    if($vorod_student && $vorod_student->id = 285){
+$send_data = Student::with(['payment' => fn($q) => $q->where('status', 'paid')])
+    ->whereHas('payment', fn($q) => $q->where('status', 'paid'))
+    ->get();
+    return view('manager',compact('send_data'));
+    }
+}
 }
 

@@ -18,6 +18,7 @@ Route::get('/pos_pay',[app_start::class,'pos_pay'])->name('pos_pay');
 Route::POST('/logout',[app_start::class,'log_out'])->name('log_out');
 Route::post('/handle-payment', [app_start::class, 'handle_Payment'])->name('handle_payment');
 Route::POST('/pos_paid',[app_start::class,'pos_paid'])->name('pos_paid');
+Route::get('/manager',[app_start::class,'manager'])->name('manager');
 
 
 
